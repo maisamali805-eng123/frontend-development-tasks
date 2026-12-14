@@ -1,0 +1,131 @@
+﻿* { box-sizing: border-box }
+:root {
+  --ink: #191831;
+  --muted: #626378;
+  --purple: #593ae6;
+  --border: #e1e1ed;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 0%, #eeebff, transparent 55%), #f8f9fd;
+  color: var(--ink);
+  font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+}
+header, main { width: min(1100px, 90%); margin: auto }
+header, .brand, .toolbar, .filters, .billing, #period, .card-top, .choose, li {
+  display: flex;
+  align-items: center;
+}
+header, .toolbar, .card-top { justify-content: space-between }
+header { padding: 24px 0 }
+.brand { font-size: 26px; font-weight: 800; letter-spacing: -1.4px; gap: 8px }
+.brand svg { width: 35px }
+a { color: var(--muted); font-weight: 600; font-size: 14px; text-decoration: none }
+a:hover { color: var(--purple); text-decoration: underline }
+main { padding: 22px 0 64px }
+h1, h2, p { margin: 0 }
+h1, .intro { text-align: center }
+h1 { font-size: clamp(36px, 5vw, 64px); letter-spacing: -.06em; line-height: 1.15 }
+h1 span { color: var(--purple) }
+p { color: var(--muted) }
+.intro { margin-top: 12px; font-size: 18px }
+.toolbar { margin: 40px 0 24px; gap: 20px }
+button {
+  background: transparent;
+  color: inherit;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font: 600 15px "Segoe UI", Arial, sans-serif;
+}
+button:focus-visible, a:focus-visible { outline: 3px solid #2461e5; outline-offset: 4px }
+.filters { background: #eaeaf3; padding: 5px; border-radius: 30px }
+.filters button { padding: 10px 21px; border-radius: 24px; color: var(--muted) }
+.filters button:hover { color: var(--purple) }
+.filters [aria-pressed=true], .filters [aria-pressed=true]:hover { background: var(--ink); color: white }
+.billing, #period { gap: 12px }
+#period { min-height: 44px }
+[aria-checked=false] span:last-child, [aria-checked=true] span:first-child { color: var(--muted); font-weight: 400 }
+i { background: var(--purple); border-radius: 25px; padding: 4px; width: 49px }
+i::after {
+  content: "";
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  transition: transform .22s;
+}
+[aria-checked=true] i::after { transform: translateX(21px) }
+strong { font-size: 13px; padding: 5px 11px; border-radius: 20px }
+.billing strong { background: #e9e3ff; color: #5030c8 }
+#plans { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px }
+article, dialog {
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background: white;
+  padding: clamp(20px, 2.35vw, 32px);
+  box-shadow: 0 8px 24px #20195108;
+}
+article {
+  flex: 1 1 270px;
+  max-width: 405px;
+  display: flex;
+  flex-direction: column;
+  transition: transform .23s, box-shadow .23s;
+}
+article[hidden] { display: none }
+.popular {
+  background: linear-gradient(#f0ecff, white 68%);
+  border-color: var(--purple);
+  outline: 1px solid var(--purple);
+}
+@media (hover: hover) {
+  article:hover { transform: translateY(-7px); box-shadow: 0 16px 36px #352c801a }
+}
+.card-top svg { width: 49px }
+.badge { background: var(--purple); color: white }
+h2 { font-size: 28px; letter-spacing: -.045em; margin: 12px 0 6px }
+.description { min-height: 3em; margin-bottom: 18px }
+.price { display: flex; align-items: baseline; gap: 7px; margin-top: auto }
+.price b { color: var(--ink); font-size: 46px; letter-spacing: -.055em; line-height: 1.2 }
+ul { list-style: none; margin: 22px 0 30px; border-top: 1px solid var(--border); padding: 22px 0 0 }
+li { gap: 11px; font-size: 15px }
+li + li { margin-top: 11px }
+li::before {
+  content: "✓";
+  text-align: center;
+  font: bold 13px/20px Arial, sans-serif;
+  background: #eeeaff;
+  color: var(--purple);
+  border-radius: 50%;
+  flex: 0 0 20px;
+}
+.choose {
+  justify-content: center;
+  width: 100%;
+  border-radius: 12px;
+  height: 50px;
+  border: 1px solid #cccbdc;
+  gap: 12px;
+}
+.choose span { font-size: 21px }
+.popular .choose, dialog .choose { background: var(--purple); color: white; border-color: transparent }
+.choose:hover { background: var(--ink); color: white }
+dialog { color: inherit; width: min(410px, 90%) }
+dialog::backdrop { background: #14133280 }
+dialog p { margin-bottom: 20px }
+#summary { font-weight: 600; color: var(--purple) }
+#updates { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+@media (max-width: 720px) {
+  .toolbar { flex-direction: column; margin: 28px 0 18px; gap: 10px }
+  .intro { font-size: 16px }
+  .billing, #period { gap: 8px }
+  .filters button { padding-inline: 17px }
+  article { padding: 24px }
+  .description { min-height: auto }
+}
+@media (prefers-reduced-motion: reduce) {
+  article, i::after { transition: none }
+}

@@ -1,0 +1,125 @@
+﻿:root {
+  --wine: #ad123e;
+  --ink: #241e23;
+  --muted: #62585e;
+  --line: #eadddf;
+  --blush: #fdf4f5;
+  scroll-behavior: smooth;
+  scroll-padding-top: 105px;
+}
+* { box-sizing: border-box }
+body { margin: 0; color: var(--ink); font: 17px/1.65 "Segoe UI", Arial, sans-serif }
+.wrap { width: min(88%, 1100px); margin: auto }
+header { position: sticky; top: 0; z-index: 3; background: white; border-bottom: 1px solid var(--line) }
+.bar, nav, .actions, .bio, ul, .button, h3, .social { display: flex; align-items: center }
+.bar, h3 { justify-content: space-between }
+.bar { min-height: 84px }
+.brand { font-size: 30px; font-weight: 800; letter-spacing: -.055em }
+span, a:hover, .social, output { color: var(--wine) }
+a { color: inherit; text-decoration: none; font-weight: 600 }
+nav { gap: clamp(18px,3.5vw,48px); font-size: 16px }
+nav a { padding-block: 8px; border-bottom: 2px solid transparent }
+nav a:hover { border-color: currentColor }
+.hero, .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; padding-block: clamp(54px,6vw,86px) }
+.hero { align-items: center; grid-template-columns: 1.15fr 1fr }
+p, h1, h2, h3, ul { margin: 0 }
+h1, h2, h3 { letter-spacing: -.055em; line-height: 1.12 }
+h1 { font-size: clamp(68px,8vw,110px); line-height: .99; margin: 20px 0 24px }
+h1 span { display: block }
+h2 { font-size: clamp(34px,4vw,48px) }
+h3 { font-size: 30px; margin-top: 23px }
+p, small { color: var(--muted) }
+.label { font-size: 13px; font-weight: 750; text-transform: uppercase; letter-spacing: .12em; color: var(--wine) }
+.label::before { content: ""; display: inline-block; vertical-align: middle; width: 32px; height: 2px; background: currentColor; margin-right: 12px }
+.lead { max-width: 455px; font-size: clamp(18px,1.6vw,22px) }
+.actions { gap: 14px; margin-top: 32px; flex-wrap: wrap }
+.button {
+  background: var(--wine);
+  border: 1.5px solid var(--wine);
+  color: white;
+  border-radius: 12px;
+  padding: 0 24px;
+  min-height: 54px;
+  justify-content: center;
+  gap: 14px;
+  font: 650 16px "Segoe UI", Arial, sans-serif;
+  cursor: pointer;
+  transition: transform .22s, background .22s;
+}
+b { font-size: 22px }
+.outline { background: white; color: var(--wine) }
+.button:hover { background: var(--ink); border-color: var(--ink); color: white; transform: translateY(-3px) }
+.portrait {
+  width: 82%;
+  max-width: 380px;
+  justify-self: center;
+  position: relative;
+  border-radius: 50% 50% 24px 24px;
+  background: #f9e5e8;
+  box-shadow: 14px 14px var(--wine);
+}
+.portrait img { display: block; width: 100%; border-radius: inherit; mix-blend-mode: multiply; aspect-ratio: 11 / 14; object-fit: cover }
+.portrait::before {
+  content: "";
+  position: absolute;
+  inset: -12px 12px 12px -12px;
+  border: 1px solid var(--wine);
+  border-radius: inherit;
+  z-index: -1;
+}
+.portrait svg { width: 20%; position: absolute; top: 4%; right: -7%; fill: var(--wine) }
+.tint { background: var(--blush) }
+.bio { gap: 16px }
+.bio img { width: 62px; height: 62px; object-fit: cover; border-radius: 50%; border: 2px solid white }
+.columns p { margin-top: 16px }
+#skills { padding-top: 6px }
+ul { flex-wrap: wrap; padding: 0; margin-top: 24px; list-style: none; gap: 12px }
+li { padding: 10px 18px; font-weight: 600; background: white; border: 1px solid var(--line); border-radius: 32px; font-size: 16px }
+li::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--wine); margin: 0 10px 2px 0 }
+#projects { padding-top: 70px }
+#projects .columns { padding-top: 32px; gap: 32px }
+.card { border: 1px solid var(--line); border-radius: 22px; padding: 18px 18px 26px; transition: transform .25s, box-shadow .25s }
+.card:hover { transform: translateY(-6px); box-shadow: 0 12px 32px #48142418 }
+.card img { width: 100%; display: block; border-radius: 12px; aspect-ratio: 124 / 91 }
+.card p, .card h3 { padding-inline: 8px }
+.card p { font-weight: 400; margin-top: 10px }
+.social { margin: 24px 0 5px; gap: 14px }
+.social svg { width: 32px }
+form, label { display: grid; gap: 8px; min-width: 0 }
+form { gap: 16px }
+label { font-size: 16px; font-weight: 600 }
+input, textarea { width: 100%; border: 1px solid #cdbfc3; border-radius: 10px; padding: 13px; font: 16px "Segoe UI", Arial, sans-serif; color: inherit; resize: vertical }
+:focus-visible { outline: 3px solid var(--wine); outline-offset: 3px }
+output:empty { display: none }
+footer { font-size: 15px }
+@media (max-width: 880px) {
+  .wrap { width: 91% }
+  .hero, .columns { gap: 5% }
+  .button { padding-inline: 16px; gap: 8px }
+  .label { font-size: 11px }
+  li { padding: 8px 13px; font-size: 15px }
+}
+@media (max-width: 700px) {
+  :root { scroll-padding-top: 120px }
+  header .bar { flex-direction: column; padding: 6px 0 }
+  nav { width: 100%; justify-content: space-between; gap: 0; font-size: clamp(13px,3.6vw,16px) }
+  .brand { font-size: 26px }
+  .hero, .columns { grid-template-columns: 100%; gap: 38px; padding-block: 44px }
+  .hero { text-align: center }
+  .lead { margin: auto }
+  .actions { justify-content: center; gap: 10px; margin-top: 24px }
+  .label { letter-spacing: .08em }
+  .label::before { display: none }
+  h1 { font-size: clamp(56px,15vw,84px) }
+  .button { font-size: 15px; padding-inline: 13px; min-height: 48px }
+  .portrait { width: min(73%,300px); margin: 14px 0 }
+  #projects { padding-top: 44px }
+  .card { padding: 12px 12px 20px }
+  #contact { scroll-margin-top: -30px }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  .button, .card { transition: none }
+}
+.portrait img { object-fit: contain; mix-blend-mode: normal }
+.bio img { object-fit: contain }

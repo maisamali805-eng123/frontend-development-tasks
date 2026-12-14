@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Maisam’s Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-page="Contact">
+  <header></header>
+  <main>
+    <section class="hero inner contact">
+      <div>
+        <h1>Get in <span>touch</span>.</h1>
+        <p>Have a project idea or feedback on my portfolio? Write a message below.</p>
+        <p class="note">This demo checks your entries in your browser. It won’t send or save your message.</p>
+      </div>
+      <form novalidate>
+        <label for="name">Name <small>2 characters minimum</small></label>
+        <input id="name" autocomplete="name" required minlength="2" aria-describedby="name-error">
+        <div id="name-error" class="error"></div>
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="email" required aria-describedby="email-error">
+        <div id="email-error" class="error"></div>
+        <label for="message">Message <small>10 characters minimum</small></label>
+        <textarea id="message" required minlength="10" rows="5" aria-describedby="message-error"></textarea>
+        <div id="message-error" class="error"></div>
+        <button class="button">Submit <svg data-icon="arrow"></svg></button>
+        <div role="status"></div>
+      </form>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+</html>
+

@@ -1,0 +1,54 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 470">
+<defs>
+ <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#202020"/></pattern>
+</defs>
+<circle cx="270" cy="242" r="207" fill="#ff803d"/>
+<path fill="url(#dots)" d="M42 304h94v96H42zM390 70h71v76h-71z"/>
+<g stroke="#191815" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<!-- hoodie -->
+<path fill="#232322" d="M107 424Q91 405 116 336Q125 293 167 280Q135 214 220 222L326 236Q365 239 358 283Q431 303 429 428Z"/>
+<path fill="#393938" stroke="none" d="M122 361Q135 289 178 295L208 316L176 309Q148 317 122 361M172 253Q165 224 217 230L197 241L239 297Z"/>
+<path fill="none" d="M167 280L233 316L258 341L308 293M156 383L181 374L169 347M115 387L145 383"/>
+<!-- neck and face -->
+<path fill="#ffbb84" d="M215 203L210 264Q209 283 258 315L288 284L291 222Z"/>
+<path fill="#191815" d="M216 218Q223 271 283 286L294 247Z"/>
+<path fill="#ffbf8e" d="M188 117L196 171C159 152 159 222 205 217Q222 261 277 269Q329 269 341 208L349 128L308 76L224 85Z"/>
+<path fill="#ee875d" stroke="none" d="M205 202Q224 251 296 263Q238 276 205 215M219 130L334 116L331 163L313 129Q266 156 219 143Z"/>
+<path d="M184 188q9-4 14 12M282 179l-4 18 10 2M261 219q17 13 37-1" fill="none"/>
+<!-- hair -->
+<path fill="#201f1d" d="M184 169Q161 158 159 130L147 132Q151 111 169 102Q139 75 180 58Q174 35 215 38Q238 2 273 29Q310 6 327 41Q367 38 360 73Q398 94 354 125L347 156L333 137L327 106Q299 136 265 122Q222 143 211 121L208 179L197 171Z"/>
+<path fill="none" stroke="#484642" stroke-width="6" d="M185 86q-5-19 24-20 8-25 37-17M281 47q20-12 29 8"/>
+<!-- glasses -->
+<g fill="none">
+<path d="M223 161Q244 155 273 161Q279 199 249 201Q223 201 223 161ZM297 161Q317 155 352 161Q354 198 322 199Q296 197 297 161ZM275 170Q286 164 297 170M223 166L202 159"/>
+<path d="M231 146q12-8 25-4M309 141q11-3 21 3" stroke-width="6"/>
+</g>
+<path stroke-width="7" d="M254 172v7M324 171v7"/>
+<path stroke="#ed8056" d="M229 209l4-4m5 5 4-4m77 2 4-4"/>
+<path stroke="#fffaf2" fill="none" d="M200 309l3 40m74-18v23"/>
+<!-- desk and sleeve -->
+<path fill="#333331" d="M106 400Q116 365 203 368L216 429H133Q102 428 106 400Z"/>
+<path fill="#ffbf8e" d="M202 390Q237 374 258 402L271 427H209Z"/>
+<path fill="#242423" d="M178 374l31-6 12 60h-36Z"/>
+<path fill="#fffaf2" d="M36 430H510"/>
+<!-- laptop -->
+<path fill="#a7a8aa" d="M246 416L283 287Q285 280 295 280H489Q502 281 497 296L461 421Z"/>
+<path fill="#e8e7e3" d="M254 416L291 288Q293 280 303 280H491Q503 280 499 295L463 417Z"/>
+<path fill="#c8c9c9" d="M206 415H465L462 425Q460 430 451 430H224Q209 430 206 415Z"/>
+<path fill="none" stroke-width="6" d="M365 336l-18 13 12 12m39-25 12 12-18 13m-7-32-14 40"/>
+<!-- floating tools -->
+<g transform="translate(33 138) rotate(-11)">
+<rect x="4" y="5" width="99" height="74" rx="13" fill="#191815"/>
+<rect width="99" height="74" rx="13" fill="#fffaf2"/>
+<path d="M31 25L17 37l14 12m37-24 14 12-14 12M55 17L44 56" fill="none" stroke-width="6"/>
+</g>
+<g transform="translate(424 153) rotate(12)">
+<rect x="4" y="5" width="76" height="76" rx="16" fill="#191815"/>
+<rect width="76" height="76" rx="16" fill="#fffaf2"/>
+<path fill="#ff803d" d="M17 16l34 11 6 15-16 16-15-6Z"/>
+<path d="M18 17l17 17M40 59l18-18 6 6-18 18Z"/>
+<circle cx="37" cy="37" r="5" fill="white"/>
+</g>
+<path fill="#fffaf2" d="M95 40q2 24 22 26-20 2-22 25-3-23-22-25 19-2 22-26ZM465 237q2 16 16 19-14 1-16 17-3-16-16-17 13-3 16-19Z"/>
+<path d="M398 87l14-24m-5 36 28-11M65 267l-14-15m10 29-24-5" stroke-width="6"/>
+</g></svg>
